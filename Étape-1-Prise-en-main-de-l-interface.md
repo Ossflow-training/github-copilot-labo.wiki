@@ -60,4 +60,4 @@ Dans le terminal : `git push -u origin feature/copilot`.
 
 ---
 
-← [Étape 0 – Préparation](Étape-0-Préparation) · [Accueil](Home) · [Étape 2 – Configuration d'équipe](Étape-2-Configuration-d-équipe) →
+[Accueil](Home) · [Étape 2 – Configuration d'équipe](Étape-2-Configuration-d-équipe) →
