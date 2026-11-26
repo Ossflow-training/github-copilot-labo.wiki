@@ -1,0 +1,17 @@
+**[Accueil](Home)**
+
+- [Étape 0 – Préparation](Étape-0-Préparation)
+- [Étape 1 – Prise en main de l'interface](Étape-1-Prise-en-main-de-l-interface)
+- [Étape 2 – Configuration d'équipe](Étape-2-Configuration-d-équipe)
+- [Étape 3 – Ask : comprendre le projet](Étape-3-Ask-comprendre-le-projet)
+- [Étape 4 – Instructions de dépôt](Étape-4-Instructions-de-dépôt)
+- [Étape 5 – Optimiser un prompt, Plan puis Agent](Étape-5-Optimiser-un-prompt-Plan-puis-Agent)
+- [Étape 6 – Prompts réutilisables](Étape-6-Prompts-réutilisables)
+- [Étape 7 – Agent personnalisé de tests](Étape-7-Agent-personnalisé-de-tests)
+- [Étape 8 – Script d'alerte par mail sur l'occupation du disque](Étape-8-Script-d-alerte-par-mail-sur-l-occupation-du-disque)
+- [Étape 9 – Modèles et coûts](Étape-9-Modèles-et-coûts)
+- [Étape 10 – Revue de code](Étape-10-Revue-de-code)
+- [Étape 11 – Cloud agent : de l'issue à la pull request](Étape-11-Cloud-agent-de-l-issue-à-la-pull-request)
+- [Étape 12 – Comprendre et corriger un échec de CI](Étape-12-Comprendre-et-corriger-un-échec-de-CI)
+- [Étape 13 – Écrire un workflow avec Copilot : alerte planifiée](Étape-13-Écrire-un-workflow-avec-Copilot-alerte-planifiée)
+- [Étape 14 – Documentation](Étape-14-Documentation)
