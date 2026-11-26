@@ -1,6 +1,5 @@
 **[Accueil](Home)**
 
-- [Étape 0 – Préparation](Étape-0-Préparation)
 - [Étape 1 – Prise en main de l'interface](Étape-1-Prise-en-main-de-l-interface)
 - [Étape 2 – Configuration d'équipe](Étape-2-Configuration-d-équipe)
 - [Étape 3 – Ask : comprendre le projet](Étape-3-Ask-comprendre-le-projet)
